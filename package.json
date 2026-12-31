@@ -34,7 +34,7 @@
   "dependencies": {
     "@materializecss/materialize": "^1.2.2",
     "idb": "^8.0.4",
-    "jquery": "^3.7.1",
+    "jquery": "^4.1.0",
     "material-icons": "^1.13.14",
     "regenerator-runtime": "^0.14.1",
     "web-push": "^4.0.0",
