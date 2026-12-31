@@ -1,5 +1,5 @@
 import "regenerator-runtime";
-import 'materialize-css/dist/js/materialize.js';
+import '@materializecss/materialize/dist/js/materialize.js';
 import "scss/style.scss";
 
 // component
