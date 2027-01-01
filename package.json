@@ -12,7 +12,7 @@
   "license": "ISC",
   "devDependencies": {
     "@babel/core": "^7.29.21",
-    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-env": "^7.29.20",
     "autoprefixer": "^10.7.1",
     "babel-loader": "^10.1.1",
     "copy-webpack-plugin": "^14.0.0",
@@ -21,7 +21,7 @@
     "mini-css-extract-plugin": "^2.10.2",
     "postcss": "^8.5.35",
     "postcss-loader": "^8.2.2",
-    "sass": "^2.3.0",
+    "sass": "^1.109.0",
     "sass-loader": "^17.2.0",
     "sharp": "^0.35.6",
     "terser-webpack-plugin": "^5.6.1",
@@ -32,9 +32,9 @@
     "workbox-webpack-plugin": "^7.4.1"
   },
   "dependencies": {
-    "@materializecss/materialize": "^2.4.0",
+    "@materializecss/materialize": "^1.2.2",
     "idb": "^8.0.4",
-    "jquery": "^4.1.0",
+    "jquery": "^3.7.1",
     "material-icons": "^1.13.14",
     "regenerator-runtime": "^0.14.1",
     "web-push": "^4.0.0",
